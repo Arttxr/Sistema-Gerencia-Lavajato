@@ -1,0 +1,2 @@
+ABC1D23;Joao Silva;Honda CG 160;completa;35.0
+XYZ9K88;Maria Souza;Yamaha Fazer 250;simples;20.0
